@@ -1,0 +1,22 @@
+{
+  "name": "Supabase Notes",
+  "description": "A published-static notes app backed by Supabase, configured at serve-time via window.__OODA_ENV__.",
+  "secrets": [
+    {
+      "key": "SUPABASE_URL",
+      "kind": "env",
+      "scope": "site",
+      "required": true,
+      "description": "Your Supabase project URL (Project Settings → API). Public — delivered to the page.",
+      "example": "https://xxxxxxxx.supabase.co"
+    },
+    {
+      "key": "SUPABASE_ANON_KEY",
+      "kind": "env",
+      "scope": "site",
+      "required": true,
+      "description": "Your Supabase anon/public key. Designed to be public and RLS-protected.",
+      "example": "eyJhbGciOi..."
+    }
+  ]
+}
